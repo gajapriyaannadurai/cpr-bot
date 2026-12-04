@@ -1,0 +1,216 @@
+{
+  "generated_at": "2026-12-05 01:06 IST",
+  "for_week": "07-Dec to 11-Dec-2026",
+  "total": 19,
+  "stocks": [
+    {
+      "sym": "ONGC",
+      "close": 223.44,
+      "cpr_upper": 223.43,
+      "cpr_lower": 223.41,
+      "w_pct": 0.009,
+      "r1": 226.22,
+      "s1": 220.64,
+      "week_high": 226.2,
+      "week_low": 220.62
+    },
+    {
+      "sym": "SUNTV",
+      "close": 646.55,
+      "cpr_upper": 646.85,
+      "cpr_lower": 646.65,
+      "w_pct": 0.031,
+      "r1": 659.45,
+      "s1": 633.85,
+      "week_high": 659.65,
+      "week_low": 634.05
+    },
+    {
+      "sym": "DELHIVERY",
+      "close": 460.7,
+      "cpr_upper": 460.63,
+      "cpr_lower": 460.47,
+      "w_pct": 0.033,
+      "r1": 469.05,
+      "s1": 452.2,
+      "week_high": 468.9,
+      "week_low": 452.05
+    },
+    {
+      "sym": "INDHOTEL",
+      "close": 901.9,
+      "cpr_upper": 901.63,
+      "cpr_lower": 901.1,
+      "w_pct": 0.059,
+      "r1": 921.53,
+      "s1": 881.73,
+      "week_high": 921.0,
+      "week_low": 881.2
+    },
+    {
+      "sym": "TORNTPOWER",
+      "close": 1172.9,
+      "cpr_upper": 1172.53,
+      "cpr_lower": 1171.8,
+      "w_pct": 0.063,
+      "r1": 1190.13,
+      "s1": 1154.93,
+      "week_high": 1189.4,
+      "week_low": 1154.2
+    },
+    {
+      "sym": "DLF",
+      "close": 801.05,
+      "cpr_upper": 802.0,
+      "cpr_lower": 801.37,
+      "w_pct": 0.079,
+      "r1": 815.37,
+      "s1": 787.37,
+      "week_high": 816.0,
+      "week_low": 788.0
+    },
+    {
+      "sym": "TATAPOWER",
+      "close": 327.0,
+      "cpr_upper": 326.8,
+      "cpr_lower": 326.4,
+      "w_pct": 0.122,
+      "r1": 333.2,
+      "s1": 320.4,
+      "week_high": 332.8,
+      "week_low": 320.0
+    },
+    {
+      "sym": "AXISBANK",
+      "close": 1407.5,
+      "cpr_upper": 1405.75,
+      "cpr_lower": 1402.25,
+      "w_pct": 0.249,
+      "r1": 1425.0,
+      "s1": 1386.5,
+      "week_high": 1421.5,
+      "week_low": 1383.0
+    },
+    {
+      "sym": "BANKBARODA",
+      "close": 276.85,
+      "cpr_upper": 278.02,
+      "cpr_lower": 277.24,
+      "w_pct": 0.283,
+      "r1": 282.22,
+      "s1": 272.27,
+      "week_high": 283.0,
+      "week_low": 273.05
+    },
+    {
+      "sym": "LT",
+      "close": 4130.0,
+      "cpr_upper": 4149.0,
+      "cpr_lower": 4136.33,
+      "w_pct": 0.307,
+      "r1": 4187.33,
+      "s1": 4085.33,
+      "week_high": 4200.0,
+      "week_low": 4098.0
+    },
+    {
+      "sym": "VOLTAS",
+      "close": 1214.3,
+      "cpr_upper": 1210.58,
+      "cpr_lower": 1203.15,
+      "w_pct": 0.612,
+      "r1": 1250.43,
+      "s1": 1170.73,
+      "week_high": 1243.0,
+      "week_low": 1163.3
+    },
+    {
+      "sym": "EMAMILTD",
+      "close": 424.9,
+      "cpr_upper": 423.38,
+      "cpr_lower": 420.35,
+      "w_pct": 0.714,
+      "r1": 430.68,
+      "s1": 416.08,
+      "week_high": 427.65,
+      "week_low": 413.05
+    },
+    {
+      "sym": "HONAUT",
+      "close": 29255.0,
+      "cpr_upper": 29612.5,
+      "cpr_lower": 29374.17,
+      "w_pct": 0.815,
+      "r1": 29891.67,
+      "s1": 28856.67,
+      "week_high": 30130.0,
+      "week_low": 29095.0
+    },
+    {
+      "sym": "EICHERMOT",
+      "close": 8172.0,
+      "cpr_upper": 8137.67,
+      "cpr_lower": 8069.0,
+      "w_pct": 0.84,
+      "r1": 8316.17,
+      "s1": 7959.17,
+      "week_high": 8247.5,
+      "week_low": 7890.5
+    },
+    {
+      "sym": "VEDL",
+      "close": 239.25,
+      "cpr_upper": 242.3,
+      "cpr_lower": 240.27,
+      "w_pct": 0.848,
+      "r1": 246.85,
+      "s1": 233.68,
+      "week_high": 248.88,
+      "week_low": 235.71
+    },
+    {
+      "sym": "JSWENERGY",
+      "close": 500.9,
+      "cpr_upper": 498.48,
+      "cpr_lower": 493.65,
+      "w_pct": 0.965,
+      "r1": 513.93,
+      "s1": 483.03,
+      "week_high": 509.1,
+      "week_low": 478.2
+    },
+    {
+      "sym": "POONAWALLA",
+      "close": 499.15,
+      "cpr_upper": 508.5,
+      "cpr_lower": 502.27,
+      "w_pct": 1.249,
+      "r1": 515.77,
+      "s1": 488.77,
+      "week_high": 522.0,
+      "week_low": 495.0
+    },
+    {
+      "sym": "APLAPOLLO",
+      "close": 1575.0,
+      "cpr_upper": 1607.25,
+      "cpr_lower": 1585.75,
+      "w_pct": 1.365,
+      "r1": 1653.5,
+      "s1": 1518.0,
+      "week_high": 1675.0,
+      "week_low": 1539.5
+    },
+    {
+      "sym": "ZYDUSLIFE",
+      "close": 1205.8,
+      "cpr_upper": 1197.33,
+      "cpr_lower": 1180.4,
+      "w_pct": 1.404,
+      "r1": 1222.73,
+      "s1": 1171.93,
+      "week_high": 1205.8,
+      "week_low": 1155.0
+    }
+  ]
+}
