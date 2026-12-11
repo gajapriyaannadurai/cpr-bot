@@ -1,117 +1,18 @@
 {
-  "generated_at": "2026-12-11 08:30 IST",
-  "for_date": "11-12-2026",
-  "total": 10,
+  "generated_at": "2026-12-11 09:10 IST",
+  "for_date": "14-12-2026",
+  "total": 1,
   "stocks": [
     {
-      "sym": "KPITTECH",
-      "close": 576.3,
-      "cpr_upper": 576.42,
-      "cpr_lower": 576.34,
-      "w_pct": 0.014,
-      "r1": 587.77,
-      "s1": 564.92,
-      "pdh": 587.85,
-      "pdl": 565.0
-    },
-    {
-      "sym": "TATAPOWER",
-      "close": 325.75,
-      "cpr_upper": 325.85,
-      "cpr_lower": 325.78,
-      "w_pct": 0.02,
-      "r1": 327.63,
-      "s1": 323.93,
-      "pdh": 327.7,
-      "pdl": 324.0
-    },
-    {
-      "sym": "ITC",
-      "close": 301.1,
-      "cpr_upper": 301.25,
-      "cpr_lower": 301.15,
-      "w_pct": 0.033,
-      "r1": 303.15,
-      "s1": 299.15,
-      "pdh": 303.25,
-      "pdl": 299.25
-    },
-    {
-      "sym": "AXISBANK",
-      "close": 1424.0,
-      "cpr_upper": 1423.3,
-      "cpr_lower": 1421.9,
-      "w_pct": 0.098,
-      "r1": 1431.1,
-      "s1": 1415.5,
-      "pdh": 1429.7,
-      "pdl": 1414.1
-    },
-    {
-      "sym": "BAJFINANCE",
-      "close": 1090.9,
-      "cpr_upper": 1090.12,
-      "cpr_lower": 1088.55,
-      "w_pct": 0.144,
-      "r1": 1098.67,
-      "s1": 1081.57,
-      "pdh": 1097.1,
-      "pdl": 1080.0
-    },
-    {
-      "sym": "POLYCAB",
-      "close": 7539.5,
-      "cpr_upper": 7556.25,
-      "cpr_lower": 7545.08,
-      "w_pct": 0.148,
-      "r1": 7629.33,
-      "s1": 7460.83,
-      "pdh": 7640.5,
-      "pdl": 7472.0
-    },
-    {
-      "sym": "KPRMILL",
-      "close": 1245.4,
-      "cpr_upper": 1251.15,
-      "cpr_lower": 1247.32,
-      "w_pct": 0.308,
-      "r1": 1268.77,
-      "s1": 1225.87,
-      "pdh": 1272.6,
-      "pdl": 1229.7
-    },
-    {
-      "sym": "IPCALAB",
-      "close": 1823.8,
-      "cpr_upper": 1833.5,
-      "cpr_lower": 1827.03,
-      "w_pct": 0.355,
-      "r1": 1851.43,
-      "s1": 1802.63,
-      "pdh": 1857.9,
-      "pdl": 1809.1
-    },
-    {
-      "sym": "SBILIFE",
-      "close": 1789.5,
-      "cpr_upper": 1807.95,
-      "cpr_lower": 1795.65,
-      "w_pct": 0.687,
-      "r1": 1821.6,
-      "s1": 1769.7,
-      "pdh": 1833.9,
-      "pdl": 1782.0
-    },
-    {
-      "sym": "BHEL",
-      "close": 429.3,
-      "cpr_upper": 434.12,
-      "cpr_lower": 430.91,
-      "w_pct": 0.749,
-      "r1": 436.53,
-      "s1": 425.28,
-      "pdh": 439.75,
-      "pdl": 428.5
+      "sym": "INDUSINDBK",
+      "close": 969.9,
+      "cpr_upper": 968.6,
+      "cpr_lower": 966.0,
+      "w_pct": 0.268,
+      "r1": 968.6,
+      "s1": 968.6,
+      "pdh": 966.0,
+      "pdl": 966.0
     }
   ]
 }
