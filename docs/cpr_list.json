@@ -1,18 +1,128 @@
 {
-  "generated_at": "2026-12-11 09:10 IST",
-  "for_date": "14-12-2026",
-  "total": 1,
+  "generated_at": "2026-12-12 09:01 IST",
+  "for_date": "11-12-2026",
+  "total": 11,
   "stocks": [
     {
-      "sym": "INDUSINDBK",
-      "close": 969.9,
-      "cpr_upper": 968.6,
-      "cpr_lower": 966.0,
-      "w_pct": 0.268,
-      "r1": 968.6,
-      "s1": 968.6,
-      "pdh": 966.0,
-      "pdl": 966.0
+      "sym": "KPITTECH",
+      "close": 576.3,
+      "cpr_upper": 576.42,
+      "cpr_lower": 576.34,
+      "w_pct": 0.014,
+      "r1": 587.77,
+      "s1": 564.92,
+      "pdh": 587.85,
+      "pdl": 565.0
+    },
+    {
+      "sym": "TATAPOWER",
+      "close": 325.75,
+      "cpr_upper": 325.85,
+      "cpr_lower": 325.78,
+      "w_pct": 0.02,
+      "r1": 327.63,
+      "s1": 323.93,
+      "pdh": 327.7,
+      "pdl": 324.0
+    },
+    {
+      "sym": "ITC",
+      "close": 301.1,
+      "cpr_upper": 301.25,
+      "cpr_lower": 301.15,
+      "w_pct": 0.033,
+      "r1": 303.15,
+      "s1": 299.15,
+      "pdh": 303.25,
+      "pdl": 299.25
+    },
+    {
+      "sym": "HDFCLIFE",
+      "close": 580.75,
+      "cpr_upper": 580.55,
+      "cpr_lower": 580.15,
+      "w_pct": 0.069,
+      "r1": 587.1,
+      "s1": 574.0,
+      "pdh": 586.7,
+      "pdl": 573.6
+    },
+    {
+      "sym": "AXISBANK",
+      "close": 1424.0,
+      "cpr_upper": 1423.3,
+      "cpr_lower": 1421.9,
+      "w_pct": 0.098,
+      "r1": 1431.1,
+      "s1": 1415.5,
+      "pdh": 1429.7,
+      "pdl": 1414.1
+    },
+    {
+      "sym": "ULTRACEMCO",
+      "close": 12215.0,
+      "cpr_upper": 12207.0,
+      "cpr_lower": 12191.0,
+      "w_pct": 0.131,
+      "r1": 12281.0,
+      "s1": 12133.0,
+      "pdh": 12265.0,
+      "pdl": 12117.0
+    },
+    {
+      "sym": "TITAN",
+      "close": 4813.7,
+      "cpr_upper": 4833.7,
+      "cpr_lower": 4820.37,
+      "w_pct": 0.277,
+      "r1": 4878.67,
+      "s1": 4762.07,
+      "pdh": 4892.0,
+      "pdl": 4775.4
+    },
+    {
+      "sym": "KPRMILL",
+      "close": 1245.4,
+      "cpr_upper": 1251.15,
+      "cpr_lower": 1247.32,
+      "w_pct": 0.308,
+      "r1": 1268.77,
+      "s1": 1225.87,
+      "pdh": 1272.6,
+      "pdl": 1229.7
+    },
+    {
+      "sym": "TORNTPHARM",
+      "close": 4964.0,
+      "cpr_upper": 5004.0,
+      "cpr_lower": 4977.33,
+      "w_pct": 0.537,
+      "r1": 5019.83,
+      "s1": 4934.83,
+      "pdh": 5046.5,
+      "pdl": 4961.5
+    },
+    {
+      "sym": "SBILIFE",
+      "close": 1789.5,
+      "cpr_upper": 1807.95,
+      "cpr_lower": 1795.65,
+      "w_pct": 0.687,
+      "r1": 1821.6,
+      "s1": 1769.7,
+      "pdh": 1833.9,
+      "pdl": 1782.0
+    },
+    {
+      "sym": "BHEL",
+      "close": 429.3,
+      "cpr_upper": 434.12,
+      "cpr_lower": 430.91,
+      "w_pct": 0.749,
+      "r1": 436.53,
+      "s1": 425.28,
+      "pdh": 439.75,
+      "pdl": 428.5
     }
   ]
 }
