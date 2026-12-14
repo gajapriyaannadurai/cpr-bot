@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-14 08:47 IST",
+  "for_date": "14-12-2026",
+  "total": 9,
+  "stocks": [
+    {
+      "sym": "IOC",
+      "close": 146.87,
+      "cpr_upper": 146.86,
+      "cpr_lower": 146.84,
+      "w_pct": 0.014,
+      "r1": 148.4,
+      "s1": 145.32,
+      "pdh": 148.38,
+      "pdl": 145.3
+    },
+    {
+      "sym": "SUNPHARMA",
+      "close": 1927.0,
+      "cpr_upper": 1926.5,
+      "cpr_lower": 1925.5,
+      "w_pct": 0.052,
+      "r1": 1940.0,
+      "s1": 1913.0,
+      "pdh": 1939.0,
+      "pdl": 1912.0
+    },
+    {
+      "sym": "TORNTPHARM",
+      "close": 4988.0,
+      "cpr_upper": 4986.08,
+      "cpr_lower": 4982.25,
+      "w_pct": 0.077,
+      "r1": 5018.33,
+      "s1": 4953.83,
+      "pdh": 5014.5,
+      "pdl": 4950.0
+    },
+    {
+      "sym": "SAIL",
+      "close": 156.9,
+      "cpr_upper": 157.22,
+      "cpr_lower": 157.0,
+      "w_pct": 0.134,
+      "r1": 158.42,
+      "s1": 155.59,
+      "pdh": 158.63,
+      "pdl": 155.8
+    },
+    {
+      "sym": "COALINDIA",
+      "close": 389.55,
+      "cpr_upper": 389.04,
+      "cpr_lower": 388.02,
+      "w_pct": 0.261,
+      "r1": 392.57,
+      "s1": 385.52,
+      "pdh": 391.55,
+      "pdl": 384.5
+    },
+    {
+      "sym": "SUNDARMFIN",
+      "close": 4241.3,
+      "cpr_upper": 4234.45,
+      "cpr_lower": 4220.75,
+      "w_pct": 0.323,
+      "r1": 4275.3,
+      "s1": 4193.6,
+      "pdh": 4261.6,
+      "pdl": 4179.9
+    },
+    {
+      "sym": "GLENMARK",
+      "close": 3019.6,
+      "cpr_upper": 3013.9,
+      "cpr_lower": 3002.5,
+      "w_pct": 0.378,
+      "r1": 3059.3,
+      "s1": 2968.5,
+      "pdh": 3047.9,
+      "pdl": 2957.1
+    },
+    {
+      "sym": "OBEROIRLTY",
+      "close": 1888.0,
+      "cpr_upper": 1884.0,
+      "cpr_lower": 1876.0,
+      "w_pct": 0.424,
+      "r1": 1904.4,
+      "s1": 1863.6,
+      "pdh": 1896.4,
+      "pdl": 1855.6
+    },
+    {
+      "sym": "MOTHERSON",
+      "close": 169.25,
+      "cpr_upper": 168.39,
+      "cpr_lower": 166.68,
+      "w_pct": 1.014,
+      "r1": 171.02,
+      "s1": 165.77,
+      "pdh": 169.3,
+      "pdl": 164.05
+    }
+  ]
+}
