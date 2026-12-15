@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-14 08:47 IST",
-  "for_date": "14-12-2026",
-  "total": 9,
+  "generated_at": "2026-12-15 08:12 IST",
+  "for_date": "15-12-2026",
+  "total": 15,
   "stocks": [
     {
-      "sym": "IOC",
-      "close": 146.87,
-      "cpr_upper": 146.86,
-      "cpr_lower": 146.84,
-      "w_pct": 0.014,
-      "r1": 148.4,
-      "s1": 145.32,
-      "pdh": 148.38,
-      "pdl": 145.3
+      "sym": "BAJAJHLDNG",
+      "close": 12090.0,
+      "cpr_upper": 12088.17,
+      "cpr_lower": 12084.5,
+      "w_pct": 0.03,
+      "r1": 12351.67,
+      "s1": 11824.67,
+      "pdh": 12348.0,
+      "pdl": 11821.0
     },
     {
-      "sym": "SUNPHARMA",
-      "close": 1927.0,
-      "cpr_upper": 1926.5,
-      "cpr_lower": 1925.5,
-      "w_pct": 0.052,
-      "r1": 1940.0,
-      "s1": 1913.0,
-      "pdh": 1939.0,
-      "pdl": 1912.0
+      "sym": "AMBUJACEM",
+      "close": 364.9,
+      "cpr_upper": 365.15,
+      "cpr_lower": 364.98,
+      "w_pct": 0.046,
+      "r1": 369.13,
+      "s1": 360.83,
+      "pdh": 369.3,
+      "pdl": 361.0
     },
     {
       "sym": "TORNTPHARM",
@@ -37,26 +37,70 @@
       "pdl": 4950.0
     },
     {
-      "sym": "SAIL",
-      "close": 156.9,
-      "cpr_upper": 157.22,
-      "cpr_lower": 157.0,
-      "w_pct": 0.134,
-      "r1": 158.42,
-      "s1": 155.59,
-      "pdh": 158.63,
-      "pdl": 155.8
+      "sym": "TITAN",
+      "close": 4769.2,
+      "cpr_upper": 4766.1,
+      "cpr_lower": 4759.9,
+      "w_pct": 0.13,
+      "r1": 4848.0,
+      "s1": 4684.2,
+      "pdh": 4841.8,
+      "pdl": 4678.0
     },
     {
-      "sym": "COALINDIA",
-      "close": 389.55,
-      "cpr_upper": 389.04,
-      "cpr_lower": 388.02,
+      "sym": "MPHASIS",
+      "close": 2420.0,
+      "cpr_upper": 2425.05,
+      "cpr_lower": 2421.68,
+      "w_pct": 0.139,
+      "r1": 2456.63,
+      "s1": 2386.73,
+      "pdh": 2460.0,
+      "pdl": 2390.1
+    },
+    {
+      "sym": "ASHOKLEY",
+      "close": 150.93,
+      "cpr_upper": 151.35,
+      "cpr_lower": 151.07,
+      "w_pct": 0.186,
+      "r1": 152.72,
+      "s1": 149.42,
+      "pdh": 153.0,
+      "pdl": 149.7
+    },
+    {
+      "sym": "NLCINDIA",
+      "close": 226.04,
+      "cpr_upper": 225.76,
+      "cpr_lower": 225.21,
+      "w_pct": 0.246,
+      "r1": 227.86,
+      "s1": 223.67,
+      "pdh": 227.3,
+      "pdl": 223.11
+    },
+    {
+      "sym": "MOTHERSON",
+      "close": 167.75,
+      "cpr_upper": 168.38,
+      "cpr_lower": 167.96,
+      "w_pct": 0.25,
+      "r1": 170.03,
+      "s1": 165.89,
+      "pdh": 170.45,
+      "pdl": 166.31
+    },
+    {
+      "sym": "INDIGO",
+      "close": 5742.0,
+      "cpr_upper": 5764.5,
+      "cpr_lower": 5749.5,
       "w_pct": 0.261,
-      "r1": 392.57,
-      "s1": 385.52,
-      "pdh": 391.55,
-      "pdl": 384.5
+      "r1": 5807.0,
+      "s1": 5692.0,
+      "pdh": 5822.0,
+      "pdl": 5707.0
     },
     {
       "sym": "SUNDARMFIN",
@@ -70,17 +114,6 @@
       "pdl": 4179.9
     },
     {
-      "sym": "GLENMARK",
-      "close": 3019.6,
-      "cpr_upper": 3013.9,
-      "cpr_lower": 3002.5,
-      "w_pct": 0.378,
-      "r1": 3059.3,
-      "s1": 2968.5,
-      "pdh": 3047.9,
-      "pdl": 2957.1
-    },
-    {
       "sym": "OBEROIRLTY",
       "close": 1888.0,
       "cpr_upper": 1884.0,
@@ -92,15 +125,48 @@
       "pdl": 1855.6
     },
     {
-      "sym": "MOTHERSON",
-      "close": 169.25,
-      "cpr_upper": 168.39,
-      "cpr_lower": 166.68,
-      "w_pct": 1.014,
-      "r1": 171.02,
-      "s1": 165.77,
-      "pdh": 169.3,
-      "pdl": 164.05
+      "sym": "MARICO",
+      "close": 940.0,
+      "cpr_upper": 947.85,
+      "cpr_lower": 942.62,
+      "w_pct": 0.557,
+      "r1": 955.67,
+      "s1": 929.57,
+      "pdh": 960.9,
+      "pdl": 934.8
+    },
+    {
+      "sym": "BPCL",
+      "close": 300.6,
+      "cpr_upper": 303.4,
+      "cpr_lower": 301.53,
+      "w_pct": 0.621,
+      "r1": 307.23,
+      "s1": 295.83,
+      "pdh": 309.1,
+      "pdl": 297.7
+    },
+    {
+      "sym": "HINDZINC",
+      "close": 531.0,
+      "cpr_upper": 535.98,
+      "cpr_lower": 532.66,
+      "w_pct": 0.625,
+      "r1": 537.63,
+      "s1": 527.68,
+      "pdh": 540.95,
+      "pdl": 531.0
+    },
+    {
+      "sym": "NYKAA",
+      "close": 369.9,
+      "cpr_upper": 373.45,
+      "cpr_lower": 371.08,
+      "w_pct": 0.64,
+      "r1": 376.98,
+      "s1": 365.18,
+      "pdh": 379.35,
+      "pdl": 367.55
     }
   ]
 }
