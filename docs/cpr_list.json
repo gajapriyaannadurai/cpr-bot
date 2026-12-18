@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17 22:15 IST",
+  "generated_at": "2026-12-18 09:08 IST",
   "for_date": "18-12-2026",
-  "total": 9,
+  "total": 10,
   "stocks": [
     {
       "sym": "DMART",
@@ -15,6 +15,28 @@
       "pdl": 3488.5
     },
     {
+      "sym": "SUNTV",
+      "close": 588.3,
+      "cpr_upper": 588.13,
+      "cpr_lower": 587.8,
+      "w_pct": 0.057,
+      "r1": 596.83,
+      "s1": 579.43,
+      "pdh": 596.5,
+      "pdl": 579.1
+    },
+    {
+      "sym": "IGL",
+      "close": 145.89,
+      "cpr_upper": 146.06,
+      "cpr_lower": 145.94,
+      "w_pct": 0.075,
+      "r1": 147.39,
+      "s1": 144.5,
+      "pdh": 147.5,
+      "pdl": 144.61
+    },
+    {
       "sym": "ONGC",
       "close": 215.5,
       "cpr_upper": 215.42,
@@ -26,26 +48,15 @@
       "pdl": 214.2
     },
     {
-      "sym": "TIINDIA",
-      "close": 2107.0,
-      "cpr_upper": 2110.3,
-      "cpr_lower": 2108.1,
-      "w_pct": 0.104,
-      "r1": 2133.1,
-      "s1": 2083.1,
-      "pdh": 2135.3,
-      "pdl": 2085.3
-    },
-    {
-      "sym": "NESTLEIND",
-      "close": 1302.0,
-      "cpr_upper": 1304.1,
-      "cpr_lower": 1302.7,
-      "w_pct": 0.108,
-      "r1": 1314.8,
-      "s1": 1290.6,
-      "pdh": 1316.2,
-      "pdl": 1292.0
+      "sym": "KOTAKBANK",
+      "close": 517.0,
+      "cpr_upper": 517.88,
+      "cpr_lower": 517.29,
+      "w_pct": 0.113,
+      "r1": 522.27,
+      "s1": 512.32,
+      "pdh": 522.85,
+      "pdl": 512.9
     },
     {
       "sym": "CIPLA",
