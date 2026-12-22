@@ -1,239 +1,213 @@
 {
-  "for_date": "21-12-2026",
+  "for_date": "23-12-2026",
   "note": "TC is always the higher of the two CPR bounds, BC the lower (inverted-day normalization applied). margin_upper/margin_lower are today_cpr.upper - tomorrow_cpr.upper and tomorrow_cpr.lower - today_cpr.lower respectively; both must be >= 0 for a genuine inside-CPR day.",
   "stocks": [
     {
+      "sym": "HCLTECH",
+      "day_yday_date": "2026-12-21",
+      "day_yday_ohlc": {
+        "H": 1457.8,
+        "L": 1430.0,
+        "C": 1451.7
+      },
+      "day_today_date": "2026-12-22",
+      "day_today_ohlc": {
+        "H": 1476.0,
+        "L": 1418.2,
+        "C": 1443.1
+      },
+      "today_cpr": {
+        "tc": 1449.1,
+        "bc": 1443.9
+      },
+      "tomorrow_cpr": {
+        "tc": 1447.1,
+        "bc": 1444.43
+      },
+      "margin_upper": 2.0,
+      "margin_lower": 0.5333,
+      "is_inside": true
+    },
+    {
+      "sym": "MARUTI",
+      "day_yday_date": "2026-12-21",
+      "day_yday_ohlc": {
+        "H": 13639.0,
+        "L": 13502.0,
+        "C": 13639.0
+      },
+      "day_today_date": "2026-12-22",
+      "day_today_ohlc": {
+        "H": 13674.0,
+        "L": 13502.0,
+        "C": 13625.0
+      },
+      "today_cpr": {
+        "tc": 13616.17,
+        "bc": 13570.5
+      },
+      "tomorrow_cpr": {
+        "tc": 13612.67,
+        "bc": 13588.0
+      },
+      "margin_upper": 3.5,
+      "margin_lower": 17.5,
+      "is_inside": true
+    },
+    {
       "sym": "M&M",
-      "day_yday_date": "2026-12-17",
+      "day_yday_date": "2026-12-21",
       "day_yday_ohlc": {
-        "H": 3498.3,
-        "L": 3405.0,
-        "C": 3492.4
+        "H": 3489.1,
+        "L": 3451.0,
+        "C": 3484.6
       },
-      "day_today_date": "2026-12-18",
+      "day_today_date": "2026-12-22",
       "day_today_ohlc": {
-        "H": 3489.6,
-        "L": 3445.4,
-        "C": 3462.0
+        "H": 3515.5,
+        "L": 3430.0,
+        "C": 3478.2
       },
       "today_cpr": {
-        "tc": 3478.82,
-        "bc": 3451.65
+        "tc": 3479.75,
+        "bc": 3470.05
       },
       "tomorrow_cpr": {
-        "tc": 3467.5,
-        "bc": 3463.83
+        "tc": 3476.38,
+        "bc": 3472.75
       },
-      "margin_upper": 11.3166,
-      "margin_lower": 12.1833,
+      "margin_upper": 3.3668,
+      "margin_lower": 2.7,
       "is_inside": true
     },
     {
-      "sym": "BAJAJ-AUTO",
-      "day_yday_date": "2026-12-17",
+      "sym": "ICICIPRULI",
+      "day_yday_date": "2026-12-18",
       "day_yday_ohlc": {
-        "H": 10478.0,
-        "L": 10291.0,
-        "C": 10311.0
+        "H": 459.35,
+        "L": 451.2,
+        "C": 451.9
       },
-      "day_today_date": "2026-12-18",
+      "day_today_date": "2026-12-21",
       "day_today_ohlc": {
-        "H": 10425.0,
-        "L": 10316.0,
-        "C": 10351.0
+        "H": 459.5,
+        "L": 449.15,
+        "C": 454.85
       },
       "today_cpr": {
-        "tc": 10384.5,
-        "bc": 10335.5
+        "tc": 455.28,
+        "bc": 453.02
       },
       "tomorrow_cpr": {
-        "tc": 10370.5,
-        "bc": 10357.5
+        "tc": 454.68,
+        "bc": 454.32
       },
-      "margin_upper": 14.0,
-      "margin_lower": 22.0,
+      "margin_upper": 0.6,
+      "margin_lower": 1.3,
       "is_inside": true
     },
     {
-      "sym": "DRREDDY",
-      "day_yday_date": "2026-12-17",
+      "sym": "BIOCON",
+      "day_yday_date": "2026-12-21",
       "day_yday_ohlc": {
-        "H": 1398.5,
-        "L": 1365.3,
-        "C": 1395.1
+        "H": 435.4,
+        "L": 428.5,
+        "C": 434.8
       },
-      "day_today_date": "2026-12-18",
+      "day_today_date": "2026-12-22",
       "day_today_ohlc": {
-        "H": 1393.0,
-        "L": 1372.6,
-        "C": 1385.7
+        "H": 437.2,
+        "L": 428.35,
+        "C": 432.2
       },
       "today_cpr": {
-        "tc": 1390.7,
-        "bc": 1381.9
+        "tc": 433.85,
+        "bc": 431.95
       },
       "tomorrow_cpr": {
-        "tc": 1384.73,
-        "bc": 1382.8
+        "tc": 432.78,
+        "bc": 432.39
       },
-      "margin_upper": 5.9667,
-      "margin_lower": 0.9,
+      "margin_upper": 1.075,
+      "margin_lower": 0.4417,
       "is_inside": true
     },
     {
-      "sym": "SBICARD",
-      "day_yday_date": "2026-12-17",
+      "sym": "CROMPTON",
+      "day_yday_date": "2026-12-21",
       "day_yday_ohlc": {
-        "H": 561.95,
-        "L": 548.6,
-        "C": 560.0
+        "H": 228.72,
+        "L": 215.99,
+        "C": 226.5
       },
-      "day_today_date": "2026-12-18",
+      "day_today_date": "2026-12-22",
       "day_today_ohlc": {
-        "H": 560.65,
-        "L": 553.0,
-        "C": 557.85
+        "H": 226.5,
+        "L": 219.35,
+        "C": 224.55
       },
       "today_cpr": {
-        "tc": 558.42,
-        "bc": 555.27
+        "tc": 225.12,
+        "bc": 222.36
       },
       "tomorrow_cpr": {
-        "tc": 557.51,
-        "bc": 556.83
+        "tc": 224.01,
+        "bc": 222.93
       },
-      "margin_upper": 0.9167,
-      "margin_lower": 1.55,
+      "margin_upper": 1.11,
+      "margin_lower": 0.57,
       "is_inside": true
     },
     {
-      "sym": "IDFCFIRSTB",
-      "day_yday_date": "2026-12-17",
+      "sym": "CUB",
+      "day_yday_date": "2026-12-21",
       "day_yday_ohlc": {
-        "H": 83.24,
-        "L": 80.05,
-        "C": 82.7
+        "H": 204.99,
+        "L": 188.1,
+        "C": 193.0
       },
-      "day_today_date": "2026-12-18",
+      "day_today_date": "2026-12-22",
       "day_today_ohlc": {
-        "H": 82.68,
-        "L": 81.47,
-        "C": 81.47
+        "H": 200.95,
+        "L": 189.6,
+        "C": 193.8
       },
       "today_cpr": {
-        "tc": 82.35,
-        "bc": 81.65
+        "tc": 196.55,
+        "bc": 194.18
       },
       "tomorrow_cpr": {
-        "tc": 82.08,
-        "bc": 81.67
+        "tc": 195.28,
+        "bc": 194.29
       },
-      "margin_upper": 0.2733,
-      "margin_lower": 0.0267,
+      "margin_upper": 1.27,
+      "margin_lower": 0.11,
       "is_inside": true
     },
     {
-      "sym": "IGL",
-      "day_yday_date": "2026-12-17",
+      "sym": "FIVESTAR",
+      "day_yday_date": "2026-12-21",
       "day_yday_ohlc": {
-        "H": 146.77,
-        "L": 144.0,
-        "C": 146.45
+        "H": 353.05,
+        "L": 338.3,
+        "C": 339.45
       },
-      "day_today_date": "2026-12-18",
+      "day_today_date": "2026-12-22",
       "day_today_ohlc": {
-        "H": 147.0,
-        "L": 144.9,
-        "C": 145.64
+        "H": 350.75,
+        "L": 333.8,
+        "C": 347.1
       },
       "today_cpr": {
-        "tc": 146.09,
-        "bc": 145.39
+        "tc": 345.67,
+        "bc": 341.53
       },
       "tomorrow_cpr": {
-        "tc": 145.95,
-        "bc": 145.74
+        "tc": 345.49,
+        "bc": 342.27
       },
-      "margin_upper": 0.145,
-      "margin_lower": 0.3583,
-      "is_inside": true
-    },
-    {
-      "sym": "APLAPOLLO",
-      "day_yday_date": "2026-12-17",
-      "day_yday_ohlc": {
-        "H": 1674.9,
-        "L": 1584.6,
-        "C": 1670.0
-      },
-      "day_today_date": "2026-12-18",
-      "day_today_ohlc": {
-        "H": 1672.0,
-        "L": 1627.1,
-        "C": 1650.7
-      },
-      "today_cpr": {
-        "tc": 1656.58,
-        "bc": 1629.75
-      },
-      "tomorrow_cpr": {
-        "tc": 1650.32,
-        "bc": 1649.55
-      },
-      "margin_upper": 6.2667,
-      "margin_lower": 19.8,
-      "is_inside": true
-    },
-    {
-      "sym": "GLENMARK",
-      "day_yday_date": "2026-12-17",
-      "day_yday_ohlc": {
-        "H": 3309.0,
-        "L": 3105.1,
-        "C": 3291.0
-      },
-      "day_today_date": "2026-12-18",
-      "day_today_ohlc": {
-        "H": 3280.8,
-        "L": 3229.4,
-        "C": 3246.5
-      },
-      "today_cpr": {
-        "tc": 3263.02,
-        "bc": 3207.05
-      },
-      "tomorrow_cpr": {
-        "tc": 3255.1,
-        "bc": 3249.37
-      },
-      "margin_upper": 7.9167,
-      "margin_lower": 42.3166,
-      "is_inside": true
-    },
-    {
-      "sym": "HFCL",
-      "day_yday_date": "2026-12-17",
-      "day_yday_ohlc": {
-        "H": 185.0,
-        "L": 174.42,
-        "C": 176.66
-      },
-      "day_today_date": "2026-12-18",
-      "day_today_ohlc": {
-        "H": 181.7,
-        "L": 176.0,
-        "C": 180.08
-      },
-      "today_cpr": {
-        "tc": 179.71,
-        "bc": 177.68
-      },
-      "tomorrow_cpr": {
-        "tc": 179.67,
-        "bc": 178.85
-      },
-      "margin_upper": 0.04,
-      "margin_lower": 1.1733,
+      "margin_upper": 0.1833,
+      "margin_lower": 0.75,
       "is_inside": true
     }
   ]
