@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-25 23:00 IST",
+  "for_week": "28-Dec to 01-Jan-2027",
+  "total": 5,
+  "stocks": [
+    {
+      "sym": "POLICYBZR",
+      "close": 1226.6,
+      "cpr_upper": 1225.98,
+      "cpr_lower": 1224.75,
+      "w_pct": 0.101,
+      "r1": 1262.23,
+      "s1": 1189.73,
+      "week_high": 1261.0,
+      "week_low": 1188.5
+    },
+    {
+      "sym": "NHPC",
+      "close": 76.48,
+      "cpr_upper": 76.6,
+      "cpr_lower": 76.52,
+      "w_pct": 0.105,
+      "r1": 78.17,
+      "s1": 74.87,
+      "week_high": 78.25,
+      "week_low": 74.95
+    },
+    {
+      "sym": "POONAWALLA",
+      "close": 532.2,
+      "cpr_upper": 534.12,
+      "cpr_lower": 532.84,
+      "w_pct": 0.241,
+      "r1": 547.42,
+      "s1": 518.27,
+      "week_high": 548.7,
+      "week_low": 519.55
+    },
+    {
+      "sym": "BIOCON",
+      "close": 418.9,
+      "cpr_upper": 427.8,
+      "cpr_lower": 421.87,
+      "w_pct": 1.416,
+      "r1": 431.27,
+      "s1": 412.47,
+      "week_high": 437.2,
+      "week_low": 418.4
+    },
+    {
+      "sym": "KPITTECH",
+      "close": 548.0,
+      "cpr_upper": 560.33,
+      "cpr_lower": 552.11,
+      "w_pct": 1.499,
+      "r1": 567.93,
+      "s1": 536.28,
+      "week_high": 576.15,
+      "week_low": 544.5
+    }
+  ]
+}
