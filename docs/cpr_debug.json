@@ -1,7 +1,33 @@
 {
-  "for_date": "28-12-2026",
+  "for_date": "29-12-2026",
   "note": "TC is always the higher of the two CPR bounds, BC the lower (inverted-day normalization applied). margin_upper/margin_lower are today_cpr.upper - tomorrow_cpr.upper and tomorrow_cpr.lower - today_cpr.lower respectively; both must be >= 0 for a genuine inside-CPR day.",
   "stocks": [
+    {
+      "sym": "INFY",
+      "day_yday_date": "2026-12-24",
+      "day_yday_ohlc": {
+        "H": 1109.5,
+        "L": 1079.0,
+        "C": 1083.5
+      },
+      "day_today_date": "2026-12-28",
+      "day_today_ohlc": {
+        "H": 1097.7,
+        "L": 1081.5,
+        "C": 1093.3
+      },
+      "today_cpr": {
+        "tc": 1094.25,
+        "bc": 1087.08
+      },
+      "tomorrow_cpr": {
+        "tc": 1092.07,
+        "bc": 1089.6
+      },
+      "margin_upper": 2.1833,
+      "margin_lower": 2.5166,
+      "is_inside": true
+    },
     {
       "sym": "BAJFINANCE",
       "day_yday_date": "2026-12-23",
@@ -26,32 +52,6 @@
       },
       "margin_upper": 3.7,
       "margin_lower": 7.1667,
-      "is_inside": true
-    },
-    {
-      "sym": "SIEMENS",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 3777.4,
-        "L": 3688.1,
-        "C": 3777.4
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 3795.0,
-        "L": 3710.4,
-        "C": 3725.0
-      },
-      "today_cpr": {
-        "tc": 3762.52,
-        "bc": 3732.75
-      },
-      "tomorrow_cpr": {
-        "tc": 3752.7,
-        "bc": 3734.23
-      },
-      "margin_upper": 9.8167,
-      "margin_lower": 1.4833,
       "is_inside": true
     },
     {
@@ -81,32 +81,6 @@
       "is_inside": true
     },
     {
-      "sym": "IRFC",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 79.19,
-        "L": 75.84,
-        "C": 76.75
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 77.55,
-        "L": 76.5,
-        "C": 77.04
-      },
-      "today_cpr": {
-        "tc": 77.51,
-        "bc": 77.0
-      },
-      "tomorrow_cpr": {
-        "tc": 77.04,
-        "bc": 77.03
-      },
-      "margin_upper": 0.48,
-      "margin_lower": 0.02,
-      "is_inside": true
-    },
-    {
       "sym": "DABUR",
       "day_yday_date": "2026-12-23",
       "day_yday_ohlc": {
@@ -133,159 +107,29 @@
       "is_inside": true
     },
     {
-      "sym": "ADANIENSOL",
-      "day_yday_date": "2026-12-23",
+      "sym": "BHARATFORG",
+      "day_yday_date": "2026-12-24",
       "day_yday_ohlc": {
-        "H": 1299.6,
-        "L": 1215.9,
-        "C": 1230.4
+        "H": 1892.9,
+        "L": 1835.0,
+        "C": 1840.9
       },
-      "day_today_date": "2026-12-24",
+      "day_today_date": "2026-12-28",
       "day_today_ohlc": {
-        "H": 1295.0,
-        "L": 1216.2,
-        "C": 1258.0
+        "H": 1868.4,
+        "L": 1841.9,
+        "C": 1863.2
       },
       "today_cpr": {
-        "tc": 1257.75,
-        "bc": 1239.52
+        "tc": 1863.95,
+        "bc": 1848.58
       },
       "tomorrow_cpr": {
-        "tc": 1257.2,
-        "bc": 1255.6
+        "tc": 1860.52,
+        "bc": 1855.15
       },
-      "margin_upper": 0.55,
-      "margin_lower": 16.0833,
-      "is_inside": true
-    },
-    {
-      "sym": "TORNTPHARM",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 5142.5,
-        "L": 5054.5,
-        "C": 5142.5
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 5157.0,
-        "L": 5075.0,
-        "C": 5115.0
-      },
-      "today_cpr": {
-        "tc": 5127.83,
-        "bc": 5098.5
-      },
-      "tomorrow_cpr": {
-        "tc": 5116.0,
-        "bc": 5115.33
-      },
-      "margin_upper": 11.8333,
-      "margin_lower": 16.8333,
-      "is_inside": true
-    },
-    {
-      "sym": "MARICO",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 961.15,
-        "L": 936.4,
-        "C": 961.15
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 958.85,
-        "L": 947.35,
-        "C": 950.0
-      },
-      "today_cpr": {
-        "tc": 957.03,
-        "bc": 948.78
-      },
-      "tomorrow_cpr": {
-        "tc": 953.1,
-        "bc": 951.03
-      },
-      "margin_upper": 3.925,
-      "margin_lower": 2.2583,
-      "is_inside": true
-    },
-    {
-      "sym": "NMDC",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 65.44,
-        "L": 64.61,
-        "C": 65.44
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 65.47,
-        "L": 64.91,
-        "C": 65.1
-      },
-      "today_cpr": {
-        "tc": 65.3,
-        "bc": 65.03
-      },
-      "tomorrow_cpr": {
-        "tc": 65.19,
-        "bc": 65.13
-      },
-      "margin_upper": 0.1117,
-      "margin_lower": 0.105,
-      "is_inside": true
-    },
-    {
-      "sym": "MOTHERSON",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 165.6,
-        "L": 162.66,
-        "C": 165.6
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 165.79,
-        "L": 163.53,
-        "C": 164.0
-      },
-      "today_cpr": {
-        "tc": 165.11,
-        "bc": 164.13
-      },
-      "tomorrow_cpr": {
-        "tc": 164.66,
-        "bc": 164.22
-      },
-      "margin_upper": 0.45,
-      "margin_lower": 0.09,
-      "is_inside": true
-    },
-    {
-      "sym": "POLYMED",
-      "day_yday_date": "2026-12-23",
-      "day_yday_ohlc": {
-        "H": 2010.4,
-        "L": 1916.3,
-        "C": 2001.3
-      },
-      "day_today_date": "2026-12-24",
-      "day_today_ohlc": {
-        "H": 2010.0,
-        "L": 1955.5,
-        "C": 1970.3
-      },
-      "today_cpr": {
-        "tc": 1988.65,
-        "bc": 1963.35
-      },
-      "tomorrow_cpr": {
-        "tc": 1982.75,
-        "bc": 1974.45
-      },
-      "margin_upper": 5.9,
-      "margin_lower": 11.1,
+      "margin_upper": 3.4334,
+      "margin_lower": 6.5667,
       "is_inside": true
     },
     {

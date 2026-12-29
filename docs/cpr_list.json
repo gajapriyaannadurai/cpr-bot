@@ -1,52 +1,8 @@
 {
-  "generated_at": "2026-12-29 02:27 IST",
-  "for_date": "28-12-2026",
-  "total": 13,
+  "generated_at": "2026-12-29 09:03 IST",
+  "for_date": "29-12-2026",
+  "total": 7,
   "stocks": [
-    {
-      "sym": "IRFC",
-      "close": 77.04,
-      "cpr_upper": 77.04,
-      "cpr_lower": 77.03,
-      "w_pct": 0.013,
-      "r1": 77.56,
-      "s1": 76.51,
-      "pdh": 77.55,
-      "pdl": 76.5
-    },
-    {
-      "sym": "TORNTPHARM",
-      "close": 5115.0,
-      "cpr_upper": 5116.0,
-      "cpr_lower": 5115.33,
-      "w_pct": 0.013,
-      "r1": 5156.33,
-      "s1": 5074.33,
-      "pdh": 5157.0,
-      "pdl": 5075.0
-    },
-    {
-      "sym": "NMDC",
-      "close": 65.1,
-      "cpr_upper": 65.19,
-      "cpr_lower": 65.13,
-      "w_pct": 0.092,
-      "r1": 65.41,
-      "s1": 64.85,
-      "pdh": 65.47,
-      "pdl": 64.91
-    },
-    {
-      "sym": "ADANIENSOL",
-      "close": 1258.0,
-      "cpr_upper": 1257.2,
-      "cpr_lower": 1255.6,
-      "w_pct": 0.127,
-      "r1": 1296.6,
-      "s1": 1217.8,
-      "pdh": 1295.0,
-      "pdl": 1216.2
-    },
     {
       "sym": "BAJFINANCE",
       "close": 1075.0,
@@ -59,15 +15,15 @@
       "pdl": 1068.4
     },
     {
-      "sym": "MARICO",
-      "close": 950.0,
-      "cpr_upper": 953.1,
-      "cpr_lower": 951.03,
-      "w_pct": 0.218,
-      "r1": 956.78,
-      "s1": 945.28,
-      "pdh": 958.85,
-      "pdl": 947.35
+      "sym": "INFY",
+      "close": 1093.3,
+      "cpr_upper": 1092.07,
+      "cpr_lower": 1089.6,
+      "w_pct": 0.226,
+      "r1": 1100.17,
+      "s1": 1083.97,
+      "pdh": 1097.7,
+      "pdl": 1081.5
     },
     {
       "sym": "DABUR",
@@ -81,17 +37,6 @@
       "pdl": 377.65
     },
     {
-      "sym": "MOTHERSON",
-      "close": 164.0,
-      "cpr_upper": 164.66,
-      "cpr_lower": 164.22,
-      "w_pct": 0.268,
-      "r1": 165.35,
-      "s1": 163.09,
-      "pdh": 165.79,
-      "pdl": 163.53
-    },
-    {
       "sym": "SUNTV",
       "close": 553.4,
       "cpr_upper": 555.65,
@@ -103,6 +48,17 @@
       "pdl": 551.5
     },
     {
+      "sym": "BHARATFORG",
+      "close": 1863.2,
+      "cpr_upper": 1860.52,
+      "cpr_lower": 1855.15,
+      "w_pct": 0.288,
+      "r1": 1873.77,
+      "s1": 1847.27,
+      "pdh": 1868.4,
+      "pdl": 1841.9
+    },
+    {
       "sym": "CIPLA",
       "close": 1536.6,
       "cpr_upper": 1544.05,
@@ -112,28 +68,6 @@
       "s1": 1524.33,
       "pdh": 1558.8,
       "pdl": 1529.3
-    },
-    {
-      "sym": "POLYMED",
-      "close": 1970.3,
-      "cpr_upper": 1982.75,
-      "cpr_lower": 1974.45,
-      "w_pct": 0.421,
-      "r1": 2001.7,
-      "s1": 1947.2,
-      "pdh": 2010.0,
-      "pdl": 1955.5
-    },
-    {
-      "sym": "SIEMENS",
-      "close": 3725.0,
-      "cpr_upper": 3752.7,
-      "cpr_lower": 3734.23,
-      "w_pct": 0.496,
-      "r1": 3776.53,
-      "s1": 3691.93,
-      "pdh": 3795.0,
-      "pdl": 3710.4
     },
     {
       "sym": "KPRMILL",
