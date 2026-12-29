@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-11-30 00:42 IST",
+  "for_month": "December 2026",
+  "total": 14,
+  "stocks": [
+    {
+      "sym": "TATAINVEST",
+      "close": 579.75,
+      "cpr_upper": 581.75,
+      "cpr_lower": 580.42,
+      "w_pct": 0.23,
+      "r1": 617.02,
+      "s1": 543.82,
+      "month_high": 618.35,
+      "month_low": 545.15
+    },
+    {
+      "sym": "BHARATFORG",
+      "close": 1771.0,
+      "cpr_upper": 1782.4,
+      "cpr_lower": 1774.8,
+      "w_pct": 0.429,
+      "r1": 1877.1,
+      "s1": 1672.5,
+      "month_high": 1884.7,
+      "month_low": 1680.1
+    },
+    {
+      "sym": "MEDPLUS",
+      "close": 613.4,
+      "cpr_upper": 611.4,
+      "cpr_lower": 607.4,
+      "w_pct": 0.652,
+      "r1": 635.8,
+      "s1": 587.0,
+      "month_high": 631.8,
+      "month_low": 583.0
+    },
+    {
+      "sym": "NLCINDIA",
+      "close": 236.51,
+      "cpr_upper": 239.31,
+      "cpr_lower": 237.44,
+      "w_pct": 0.789,
+      "r1": 253.03,
+      "s1": 221.85,
+      "month_high": 254.9,
+      "month_low": 223.72
+    },
+    {
+      "sym": "INFY",
+      "close": 1151.3,
+      "cpr_upper": 1146.1,
+      "cpr_lower": 1135.7,
+      "w_pct": 0.903,
+      "r1": 1209.2,
+      "s1": 1083.0,
+      "month_high": 1198.8,
+      "month_low": 1072.6
+    },
+    {
+      "sym": "CESC",
+      "close": 127.39,
+      "cpr_upper": 129.32,
+      "cpr_lower": 128.03,
+      "w_pct": 1.013,
+      "r1": 133.91,
+      "s1": 122.16,
+      "month_high": 135.2,
+      "month_low": 123.45
+    },
+    {
+      "sym": "TIINDIA",
+      "close": 2243.2,
+      "cpr_upper": 2229.77,
+      "cpr_lower": 2202.9,
+      "w_pct": 1.198,
+      "r1": 2375.87,
+      "s1": 2083.67,
+      "month_high": 2349.0,
+      "month_low": 2056.8
+    },
+    {
+      "sym": "BHEL",
+      "close": 421.95,
+      "cpr_upper": 419.03,
+      "cpr_lower": 413.2,
+      "w_pct": 1.382,
+      "r1": 444.13,
+      "s1": 393.93,
+      "month_high": 438.3,
+      "month_low": 388.1
+    },
+    {
+      "sym": "HINDCOPPER",
+      "close": 418.5,
+      "cpr_upper": 430.1,
+      "cpr_lower": 422.37,
+      "w_pct": 1.848,
+      "r1": 459.07,
+      "s1": 385.67,
+      "month_high": 466.8,
+      "month_low": 393.4
+    },
+    {
+      "sym": "SAIL",
+      "close": 163.95,
+      "cpr_upper": 170.1,
+      "cpr_lower": 166.0,
+      "w_pct": 2.503,
+      "r1": 177.1,
+      "s1": 154.91,
+      "month_high": 181.2,
+      "month_low": 159.01
+    },
+    {
+      "sym": "MAZDOCK",
+      "close": 1890.0,
+      "cpr_upper": 1866.3,
+      "cpr_lower": 1818.9,
+      "w_pct": 2.508,
+      "r1": 1974.7,
+      "s1": 1757.9,
+      "month_high": 1927.3,
+      "month_low": 1710.5
+    },
+    {
+      "sym": "ZYDUSLIFE",
+      "close": 1156.9,
+      "cpr_upper": 1209.35,
+      "cpr_lower": 1174.38,
+      "w_pct": 3.022,
+      "r1": 1231.63,
+      "s1": 1117.13,
+      "month_high": 1266.6,
+      "month_low": 1152.1
+    },
+    {
+      "sym": "AARTIIND",
+      "close": 438.15,
+      "cpr_upper": 458.92,
+      "cpr_lower": 445.07,
+      "w_pct": 3.161,
+      "r1": 478.95,
+      "s1": 411.2,
+      "month_high": 492.8,
+      "month_low": 425.05
+    },
+    {
+      "sym": "YESBANK",
+      "close": 17.8,
+      "cpr_upper": 17.43,
+      "cpr_lower": 16.7,
+      "w_pct": 4.139,
+      "r1": 18.99,
+      "s1": 15.88,
+      "month_high": 18.25,
+      "month_low": 15.14
+    }
+  ]
+}
