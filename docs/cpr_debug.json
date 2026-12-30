@@ -263,32 +263,6 @@
       "is_inside": true
     },
     {
-      "sym": "CHOLAFIN",
-      "day_yday_date": "2026-12-28",
-      "day_yday_ohlc": {
-        "H": 1758.9,
-        "L": 1734.3,
-        "C": 1753.0
-      },
-      "day_today_date": "2026-12-29",
-      "day_today_ohlc": {
-        "H": 1764.6,
-        "L": 1737.0,
-        "C": 1747.4
-      },
-      "today_cpr": {
-        "tc": 1750.87,
-        "bc": 1746.6
-      },
-      "tomorrow_cpr": {
-        "tc": 1750.8,
-        "bc": 1748.53
-      },
-      "margin_upper": 0.0667,
-      "margin_lower": 1.9333,
-      "is_inside": true
-    },
-    {
       "sym": "ICICIPRULI",
       "day_yday_date": "2026-12-24",
       "day_yday_ohlc": {
@@ -598,6 +572,58 @@
       },
       "margin_upper": 2.575,
       "margin_lower": 0.2417,
+      "is_inside": true
+    },
+    {
+      "sym": "PIIND",
+      "day_yday_date": "2026-12-24",
+      "day_yday_ohlc": {
+        "H": 1302.0,
+        "L": 1276.2,
+        "C": 1278.0
+      },
+      "day_today_date": "2026-12-28",
+      "day_today_ohlc": {
+        "H": 1291.6,
+        "L": 1272.8,
+        "C": 1291.2
+      },
+      "today_cpr": {
+        "tc": 1289.1,
+        "bc": 1281.7
+      },
+      "tomorrow_cpr": {
+        "tc": 1288.2,
+        "bc": 1282.2
+      },
+      "margin_upper": 0.9,
+      "margin_lower": 0.5,
+      "is_inside": true
+    },
+    {
+      "sym": "HONAUT",
+      "day_yday_date": "2026-12-24",
+      "day_yday_ohlc": {
+        "H": 28145.0,
+        "L": 27705.0,
+        "C": 27805.0
+      },
+      "day_today_date": "2026-12-28",
+      "day_today_ohlc": {
+        "H": 28100.0,
+        "L": 27605.0,
+        "C": 27930.0
+      },
+      "today_cpr": {
+        "tc": 27925.0,
+        "bc": 27845.0
+      },
+      "tomorrow_cpr": {
+        "tc": 27904.17,
+        "bc": 27852.5
+      },
+      "margin_upper": 20.8333,
+      "margin_lower": 7.5,
       "is_inside": true
     },
     {
